@@ -1,0 +1,22 @@
+{
+    "competicoes": [
+        {
+            "nome": "SÉRIE A",
+            "img-src": "img/serie_a.png",
+            "temporadas": [2026],
+            "match": {
+                "2026": ["SA_xT_completo.csv", "SÉRIE A - 2026.csv"]
+            },
+            "type": "main"
+        },
+        {
+            "nome": "SÉRIE B",
+            "img-src": "img/serie_b.png",
+            "temporadas": [2026],
+            "match": {
+                "2026": ["xT_completo.csv", "SÉRIE B - 2026.csv"]
+            },
+            "type": "main"
+        }
+    ]
+}
